@@ -1,0 +1,7 @@
+cd convert-bet-bot
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/isma2580/convert-bet-bot.git
+git push -u origin main
